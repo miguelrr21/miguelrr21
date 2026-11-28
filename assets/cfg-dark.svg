@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 774" width="900" height="774" role="img" aria-label="Miguel Ángel Rodríguez Romero — Control Flow Graph">
+  <defs>
+    <style>
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', 'Consolas', 'Courier New', monospace; }
+      .hdr { font-size: 11.5px; font-weight: 700; }
+      .hdr-sub { font-size: 11px; }
+      .code { font-size: 11.5px; }
+    </style>
+    <marker id="arr-true" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#3fb950" />
+    </marker>
+    <marker id="arr-false" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#f85149" />
+    </marker>
+    <marker id="arr-uncond" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#388bfd" />
+    </marker>
+  </defs>
+
+  <rect width="900" height="774" fill="#0d1117" />
+
+  <!-- CFG Edges: green=true, red=false, blue=unconditional -->
+  <path d="M 360 166 L 360 188 L 226 188 L 226 208" fill="none" stroke="#f85149" stroke-width="1.5" marker-end="url(#arr-false)" />
+  <path d="M 540 166 L 540 188 L 674 188 L 674 208" fill="none" stroke="#3fb950" stroke-width="1.5" marker-end="url(#arr-true)" />
+
+  <path d="M 226 324 L 226 345 L 420 345 L 420 364" fill="none" stroke="#388bfd" stroke-width="1.5" marker-end="url(#arr-uncond)" />
+  <path d="M 674 324 L 674 345 L 480 345 L 480 364" fill="none" stroke="#388bfd" stroke-width="1.5" marker-end="url(#arr-uncond)" />
+
+  <path d="M 360 494 L 360 516 L 226 516 L 226 536" fill="none" stroke="#f85149" stroke-width="1.5" marker-end="url(#arr-false)" />
+  <path d="M 540 494 L 540 516 L 674 516 L 674 536" fill="none" stroke="#3fb950" stroke-width="1.5" marker-end="url(#arr-true)" />
+
+  <path d="M 226 636 L 226 656 L 420 656 L 420 674" fill="none" stroke="#388bfd" stroke-width="1.5" marker-end="url(#arr-uncond)" />
+  <path d="M 674 636 L 674 656 L 480 656 L 480 674" fill="none" stroke="#388bfd" stroke-width="1.5" marker-end="url(#arr-uncond)" />
+
+  <rect x="177" y="22" width="550" height="146" fill="#010409" opacity="0.6" />
+  <rect x="175" y="20" width="550" height="146" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <rect x="175.5" y="20.5" width="549" height="23" fill="#1b2433" />
+  <line x1="175" y1="44" x2="725" y2="44" stroke="#30363d" stroke-width="1" />
+  <text x="185" y="36" class="mono hdr" fill="#e6edf3">sub_401000:</text>
+  <text x="715" y="36" text-anchor="end" class="mono hdr-sub" fill="#8b949e">proc near</text>
+  <text x="187" y="62" class="mono code"><tspan fill="#6e7681">00401000</tspan><tspan x="255" fill="#58a6ff" font-weight="700">push</tspan><tspan x="295" fill="#f47067">rbp</tspan></text>
+  <text x="187" y="80" class="mono code"><tspan fill="#6e7681">00401001</tspan><tspan x="255" fill="#58a6ff" font-weight="700">mov</tspan><tspan x="295" fill="#f47067">rbp</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#f47067">rsp</tspan></text>
+  <text x="187" y="98" class="mono code"><tspan fill="#6e7681">00401004</tspan><tspan x="255" fill="#58a6ff" font-weight="700">lea</tspan><tspan x="295" fill="#f47067">rdi</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#79c0ff">aMiguel</tspan><tspan x="411" fill="#6e7681">; </tspan><tspan fill="#f0f6fc" font-weight="600">Miguel Ángel Rodríguez Romero</tspan></text>
+  <text x="187" y="116" class="mono code"><tspan fill="#6e7681">0040100B</tspan><tspan x="255" fill="#58a6ff" font-weight="700">lea</tspan><tspan x="295" fill="#f47067">rsi</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#79c0ff">aLoc</tspan><tspan x="411" fill="#6e7681">; </tspan><tspan fill="#c9d1d9">miguelrr21 · Huelva, Spain</tspan></text>
+  <text x="187" y="134" class="mono code"><tspan fill="#6e7681">00401012</tspan><tspan x="255" fill="#58a6ff" font-weight="700">test</tspan><tspan x="295" fill="#f47067">eax</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#f47067">eax</tspan></text>
+  <text x="187" y="152" class="mono code"><tspan fill="#6e7681">00401014</tspan><tspan x="255" fill="#58a6ff" font-weight="700">jnz</tspan><tspan x="295" fill="#6e7681">short </tspan><tspan fill="#79c0ff">loc_401040</tspan></text>
+  <rect x="18" y="212" width="420" height="114" fill="#010409" opacity="0.6" />
+  <rect x="16" y="210" width="420" height="114" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <rect x="16.5" y="210.5" width="419" height="23" fill="#1b2433" />
+  <line x1="16" y1="234" x2="436" y2="234" stroke="#30363d" stroke-width="1" />
+  <text x="26" y="226" class="mono hdr" fill="#e6edf3">loc_401016:</text>
+  <text x="426" y="226" text-anchor="end" class="mono hdr-sub" fill="#8b949e">; education</text>
+  <text x="28" y="252" class="mono code"><tspan fill="#6e7681">00401016</tspan><tspan x="96" fill="#58a6ff" font-weight="700">lea</tspan><tspan x="136" fill="#f47067">rax</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#79c0ff">aDegree</tspan><tspan x="234" fill="#6e7681">; </tspan><tspan fill="#f0f6fc" font-weight="600">B.Sc. Computer Science</tspan></text>
+  <text x="28" y="270" class="mono code"><tspan fill="#6e7681">0040101D</tspan><tspan x="96" fill="#58a6ff" font-weight="700">lea</tspan><tspan x="136" fill="#f47067">rbx</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#79c0ff">aTrack</tspan><tspan x="234" fill="#6e7681">; </tspan><tspan fill="#c9d1d9">Data Science</tspan></text>
+  <text x="28" y="288" class="mono code"><tspan fill="#6e7681">00401024</tspan><tspan x="96" fill="#58a6ff" font-weight="700">lea</tspan><tspan x="136" fill="#f47067">rcx</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#79c0ff">aUniv</tspan><tspan x="234" fill="#6e7681">; </tspan><tspan fill="#c9d1d9">ETSI · Univ. of Huelva</tspan></text>
+  <text x="28" y="306" class="mono code"><tspan fill="#6e7681">0040102B</tspan><tspan x="96" fill="#58a6ff" font-weight="700">jmp</tspan><tspan x="136" fill="#6e7681">short </tspan><tspan fill="#79c0ff">loc_401070</tspan></text>
+  <rect x="466" y="212" width="420" height="114" fill="#010409" opacity="0.6" />
+  <rect x="464" y="210" width="420" height="114" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <rect x="464.5" y="210.5" width="419" height="23" fill="#1b2433" />
+  <line x1="464" y1="234" x2="884" y2="234" stroke="#30363d" stroke-width="1" />
+  <text x="474" y="226" class="mono hdr" fill="#e6edf3">loc_401040:</text>
+  <text x="874" y="226" text-anchor="end" class="mono hdr-sub" fill="#8b949e">; community</text>
+  <text x="476" y="252" class="mono code"><tspan fill="#6e7681">00401040</tspan><tspan x="544" fill="#58a6ff" font-weight="700">lea</tspan><tspan x="584" fill="#f47067">rax</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#79c0ff">aOrg</tspan><tspan x="682" fill="#6e7681">; </tspan><tspan fill="#f0f6fc" font-weight="600">GDGoC Univ. of Huelva</tspan></text>
+  <text x="476" y="270" class="mono code"><tspan fill="#6e7681">00401047</tspan><tspan x="544" fill="#58a6ff" font-weight="700">mov</tspan><tspan x="584" fill="#f47067">rbx</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#79c0ff">LEAD</tspan><tspan x="682" fill="#6e7681">; </tspan><tspan fill="#c9d1d9">Founder &amp; Lead</tspan></text>
+  <text x="476" y="288" class="mono code"><tspan fill="#6e7681">0040104E</tspan><tspan x="544" fill="#58a6ff" font-weight="700">lea</tspan><tspan x="584" fill="#f47067">rcx</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#79c0ff">aWeb</tspan><tspan x="682" fill="#6e7681">; </tspan><tspan fill="#c9d1d9">gdguhu.com</tspan></text>
+  <text x="476" y="306" class="mono code"><tspan fill="#6e7681">00401055</tspan><tspan x="544" fill="#58a6ff" font-weight="700">jmp</tspan><tspan x="584" fill="#6e7681">short </tspan><tspan fill="#79c0ff">loc_401070</tspan></text>
+  <rect x="127" y="368" width="650" height="128" fill="#010409" opacity="0.6" />
+  <rect x="125" y="366" width="650" height="128" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <rect x="125.5" y="366.5" width="649" height="23" fill="#1b2433" />
+  <line x1="125" y1="390" x2="775" y2="390" stroke="#30363d" stroke-width="1" />
+  <text x="135" y="382" class="mono hdr" fill="#e6edf3">loc_401070:</text>
+  <text x="765" y="382" text-anchor="end" class="mono hdr-sub" fill="#8b949e">; projects</text>
+  <text x="137" y="408" class="mono code"><tspan fill="#6e7681">00401070</tspan><tspan x="205" fill="#58a6ff" font-weight="700">call</tspan><tspan x="245" fill="#79c0ff">LupaBin</tspan><tspan x="389" fill="#6e7681">; </tspan><tspan fill="#f0f6fc" font-weight="600">lupabin.com · evidence-first static PE tutor</tspan></text>
+  <text x="137" y="426" class="mono code"><tspan fill="#6e7681">00401075</tspan><tspan x="205" fill="#58a6ff" font-weight="700">call</tspan><tspan x="245" fill="#79c0ff">openbadges</tspan><tspan x="389" fill="#6e7681">; </tspan><tspan fill="#c9d1d9">Open Badges v2.0 platform (TS / Astro)</tspan></text>
+  <text x="137" y="444" class="mono code"><tspan fill="#6e7681">0040107A</tspan><tspan x="205" fill="#58a6ff" font-weight="700">call</tspan><tspan x="245" fill="#79c0ff">sec_tools</tspan><tspan x="389" fill="#6e7681">; </tspan><tspan fill="#c9d1d9">port-scanner-cpp · auth-log-analyzer</tspan></text>
+  <text x="137" y="462" class="mono code"><tspan fill="#6e7681">0040107F</tspan><tspan x="205" fill="#58a6ff" font-weight="700">cmp</tspan><tspan x="245" fill="#6e7681">[</tspan><tspan fill="#f47067">rbp</tspan><tspan fill="#6e7681">+evidence], </tspan><tspan fill="#f47067">0</tspan></text>
+  <text x="137" y="480" class="mono code"><tspan fill="#6e7681">00401086</tspan><tspan x="205" fill="#58a6ff" font-weight="700">jz</tspan><tspan x="245" fill="#6e7681">short </tspan><tspan fill="#79c0ff">loc_4010A0</tspan></text>
+  <rect x="18" y="540" width="420" height="98" fill="#010409" opacity="0.6" />
+  <rect x="16" y="538" width="420" height="98" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <rect x="16.5" y="538.5" width="419" height="23" fill="#1b2433" />
+  <line x1="16" y1="562" x2="436" y2="562" stroke="#30363d" stroke-width="1" />
+  <text x="26" y="554" class="mono hdr" fill="#e6edf3">loc_401088:</text>
+  <text x="426" y="554" text-anchor="end" class="mono hdr-sub" fill="#8b949e">; toolchain</text>
+  <text x="28" y="580" class="mono code"><tspan fill="#6e7681">00401088</tspan><tspan x="96" fill="#58a6ff" font-weight="700">lea</tspan><tspan x="136" fill="#f47067">rdi</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#79c0ff">aLangs</tspan><tspan x="234" fill="#6e7681">; </tspan><tspan fill="#c9d1d9">Python · C++ · TS · x86</tspan></text>
+  <text x="28" y="598" class="mono code"><tspan fill="#6e7681">0040108F</tspan><tspan x="96" fill="#58a6ff" font-weight="700">lea</tspan><tspan x="136" fill="#f47067">rsi</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#79c0ff">aTools</tspan><tspan x="234" fill="#6e7681">; </tspan><tspan fill="#c9d1d9">Ghidra · YARA · PE · UPX</tspan></text>
+  <text x="28" y="616" class="mono code"><tspan fill="#6e7681">00401096</tspan><tspan x="96" fill="#58a6ff" font-weight="700">jmp</tspan><tspan x="136" fill="#6e7681">short </tspan><tspan fill="#79c0ff">loc_4010B0</tspan></text>
+  <rect x="466" y="540" width="420" height="98" fill="#010409" opacity="0.6" />
+  <rect x="464" y="538" width="420" height="98" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <rect x="464.5" y="538.5" width="419" height="23" fill="#1b2433" />
+  <line x1="464" y1="562" x2="884" y2="562" stroke="#30363d" stroke-width="1" />
+  <text x="474" y="554" class="mono hdr" fill="#e6edf3">loc_4010A0:</text>
+  <text x="874" y="554" text-anchor="end" class="mono hdr-sub" fill="#8b949e">; abstain</text>
+  <text x="476" y="580" class="mono code"><tspan fill="#6e7681">004010A0</tspan><tspan x="544" fill="#58a6ff" font-weight="700">xor</tspan><tspan x="584" fill="#f47067">eax</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#f47067">eax</tspan><tspan x="682" fill="#6e7681">; </tspan><tspan fill="#c9d1d9">abstain if insufficient</tspan></text>
+  <text x="476" y="598" class="mono code"><tspan fill="#6e7681">004010A2</tspan><tspan x="544" fill="#58a6ff" font-weight="700">nop</tspan><tspan x="682" fill="#6e7681">; </tspan><tspan fill="#c9d1d9">never execute samples</tspan></text>
+  <text x="476" y="616" class="mono code"><tspan fill="#6e7681">004010A3</tspan><tspan x="544" fill="#58a6ff" font-weight="700">jmp</tspan><tspan x="584" fill="#6e7681">short </tspan><tspan fill="#79c0ff">loc_4010B0</tspan></text>
+  <rect x="232" y="678" width="440" height="78" fill="#010409" opacity="0.6" />
+  <rect x="230" y="676" width="440" height="78" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <rect x="230.5" y="676.5" width="439" height="23" fill="#1b2433" />
+  <line x1="230" y1="700" x2="670" y2="700" stroke="#30363d" stroke-width="1" />
+  <text x="240" y="692" class="mono hdr" fill="#e6edf3">loc_4010B0:</text>
+  <text x="660" y="692" text-anchor="end" class="mono hdr-sub" fill="#8b949e">sub_401000 endp</text>
+  <text x="242" y="718" class="mono code"><tspan fill="#6e7681">004010B0</tspan><tspan x="310" fill="#58a6ff" font-weight="700">pop</tspan><tspan x="350" fill="#f47067">rbp</tspan></text>
+  <text x="242" y="736" class="mono code"><tspan fill="#6e7681">004010B1</tspan><tspan x="310" fill="#58a6ff" font-weight="700">retn</tspan><tspan x="427" fill="#6e7681">; </tspan><tspan fill="#c9d1d9">lupabin.com · gdguhu.com</tspan></text>
+</svg>
